@@ -1,0 +1,6 @@
+streamlit
+faster-whisper
+transformers
+torch
+accelerate
+einops
